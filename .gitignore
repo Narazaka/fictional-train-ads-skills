@@ -1,0 +1,5 @@
+node_modules/
+proof-paper/
+proof-screen/
+.DS_Store
+Thumbs.db

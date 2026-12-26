@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1040" viewBox="0 0 1000 541.6666666666666">
+<title>武蔵山形温泉 今度の休みは、露天風呂三昧。</title>
+<rect x="0" y="0" width="1000" height="541.6667" fill="#d7ded5"/>
+<image x="0" y="0" width="1000" height="542" preserveAspectRatio="xMidYMid slice" href="../images/ad-14.jpg"/>
+<defs>
+<linearGradient id="onsen-wash">
+<stop stop-color="#f4f1e5" stop-opacity="0"/>
+<stop offset=".6" stop-color="#f4f1e5" stop-opacity=".1"/>
+<stop offset=".77" stop-color="#f4f1e5" stop-opacity=".67"/>
+<stop offset="1" stop-color="#f4f1e5" stop-opacity=".97"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="1000" height="542" fill="url(#onsen-wash)"/>
+<text x="920" y="21.450000000000003" font-size="43" fill="#243f3c" font-weight="500" font-family="Noto Serif JP, serif" writing-mode="vertical-rl" text-orientation="upright" letter-spacing="3.44">今度の休みは、</text>
+<text x="853" y="62.45" font-size="43" fill="#243f3c" font-weight="500" font-family="Noto Serif JP, serif" writing-mode="vertical-rl" text-orientation="upright" letter-spacing="3.44">露天風呂三昧。</text>
+<text x="781" y="47.4" font-size="16" fill="#3b5750" font-weight="500" font-family="Noto Serif JP, serif" writing-mode="vertical-rl" text-orientation="upright" letter-spacing="1.28">三つの宿のお風呂を一八〇〇円で。</text>
+<text x="39" y="61" font-size="18" fill="#f9f5df" font-weight="500" font-family="Noto Serif JP, serif" letter-spacing="4">武蔵山形温泉</text>
+<text x="40" y="85" font-size="11" fill="#f9f5df" font-weight="500" font-family="Noto Serif JP, serif" letter-spacing="1">MUSASHI-YAMAGATA ONSEN</text>
+<rect x="29" y="366" width="677" height="150" fill="#f7f4e9" fill-opacity="0.96"/>
+<text x="47" y="395" font-size="18" fill="#29483e" font-weight="500" font-family="Noto Serif JP, serif">三つの宿を、一枚で。</text>
+<text x="47" y="419" font-size="12" fill="#496254" font-weight="500" font-family="Noto Sans JP, sans-serif">湯めぐり券／各宿１回入浴</text>
+<text x="47" y="459" font-size="32" fill="#29483e" font-weight="500" font-family="Noto Serif JP, serif">1,800</text>
+<text x="139" y="458" font-size="13" fill="#29483e" font-weight="500" font-family="Noto Sans JP, sans-serif">円（税込）</text>
+<text x="47" y="479" font-size="11" fill="#496254" font-weight="500" font-family="Noto Sans JP, sans-serif">12.1 — 2.28  休館日は公式案内へ</text>
+<rect x="45" y="491" width="73" height="20" fill="#dce4d4"/>
+<text x="81" y="504" font-size="9" fill="#29483e" font-weight="500" font-family="Noto Sans JP, sans-serif" text-anchor="middle">武蔵山形駅</text>
+<line x1="122" y1="502" x2="217" y2="502" stroke="#6e8472" stroke-width="1.8"/>
+<path d="M211 499 L217 502 L211 505" fill="none" stroke="#6e8472" stroke-width="1.4"/>
+<text x="170" y="496" font-size="8" fill="#496254" font-weight="500" font-family="Noto Sans JP, sans-serif" text-anchor="middle">送迎 約45分</text>
+<rect x="222" y="491" width="62" height="20" fill="#dce4d4"/>
+<text x="253" y="504" font-size="9" fill="#29483e" font-weight="500" font-family="Noto Sans JP, sans-serif" text-anchor="middle">温泉案内所</text>
+<line x1="300" y1="380" x2="300" y2="504" stroke="#b6bfb2" stroke-width="0.7"/>
+<rect x="312" y="376" width="379" height="129" fill="#eeeee0"/>
+<text x="323" y="389" font-size="10" fill="#29483e" font-weight="500" font-family="Noto Sans JP, sans-serif">温泉街案内</text>
+<path d="M477 376 Q472 402 485 427 T480 475 L479 505" fill="none" stroke="#d4e2d9" stroke-width="34"/>
+<path d="M503 376 Q488 403 509 432 T503 505" fill="none" stroke="#97bfc5" stroke-width="12"/>
+<path d="M503 376 Q488 403 509 432 T503 505" fill="none" stroke="#d8eaeb" stroke-width="1.5"/>
+<path d="M347 412 H653 M347 475 H653 M398 395 V494 M570 395 V494" fill="none" stroke="#c5c5ad" stroke-width="9"/>
+<path d="M347 412 H653 M347 475 H653 M398 395 V494 M570 395 V494" fill="none" stroke="#fffdf3" stroke-width="6"/>
+<rect x="484" y="407" width="33" height="10" fill="#fffdf3" stroke="#8b9d91" stroke-width="0.7"/>
+<rect x="484" y="470" width="33" height="10" fill="#fffdf3" stroke="#8b9d91" stroke-width="0.7"/>
+<text x="518" y="408" font-size="7" fill="#667d74" font-weight="500" font-family="Noto Sans JP, sans-serif">上の橋</text>
+<text x="516" y="489" font-size="7" fill="#667d74" font-weight="500" font-family="Noto Sans JP, sans-serif">湯の橋</text>
+<rect x="370" y="424" width="18" height="17" fill="#daddca" stroke="#bcc4ad" stroke-width="0.5"/>
+<rect x="413" y="424" width="21" height="15" fill="#daddca" stroke="#bcc4ad" stroke-width="0.5"/>
+<rect x="441" y="424" width="17" height="15" fill="#daddca" stroke="#bcc4ad" stroke-width="0.5"/>
+<rect x="530" y="424" width="25" height="17" fill="#daddca" stroke="#bcc4ad" stroke-width="0.5"/>
+<rect x="590" y="425" width="20" height="18" fill="#daddca" stroke="#bcc4ad" stroke-width="0.5"/>
+<rect x="619" y="425" width="18" height="18" fill="#daddca" stroke="#bcc4ad" stroke-width="0.5"/>
+<rect x="388" y="394" width="21" height="15" fill="#ba7d65"/>
+<circle cx="398" cy="401" r="6" fill="#fffaf0"/>
+<text x="398" y="404" font-size="8" fill="#99523d" font-weight="500" font-family="Noto Sans JP, sans-serif" text-anchor="middle">1</text>
+<text x="328" y="403" font-size="10" fill="#795441" font-weight="500" font-family="Noto Serif JP, serif">松風荘</text>
+<line x1="374" y1="401" x2="387" y2="401" stroke="#a9b39c" stroke-width="0.7"/>
+<rect x="560" y="394" width="21" height="15" fill="#ba7d65"/>
+<circle cx="570" cy="401" r="6" fill="#fffaf0"/>
+<text x="570" y="404" font-size="8" fill="#99523d" font-weight="500" font-family="Noto Sans JP, sans-serif" text-anchor="middle">2</text>
+<text x="588" y="403" font-size="10" fill="#795441" font-weight="500" font-family="Noto Serif JP, serif">山川館</text>
+<rect x="560" y="482" width="21" height="15" fill="#ba7d65"/>
+<circle cx="570" cy="489" r="6" fill="#fffaf0"/>
+<text x="570" y="492" font-size="8" fill="#99523d" font-weight="500" font-family="Noto Sans JP, sans-serif" text-anchor="middle">3</text>
+<text x="587" y="494" font-size="10" fill="#795441" font-weight="500" font-family="Noto Serif JP, serif">川音旅館</text>
+<rect x="386" y="465" width="24" height="18" fill="#647b66"/>
+<text x="398" y="478" font-size="11" fill="#ffffff" font-weight="500" font-family="Noto Serif JP, serif" text-anchor="middle">i</text>
+<text x="323" y="497" font-size="9" fill="#496254" font-weight="500" font-family="Noto Sans JP, sans-serif">温泉案内所・バス停</text>
+<path d="M397 484 L380 490" fill="none" stroke="#71816d" stroke-width="0.8"/>
+<path d="M398 475 V412 H570 V489" fill="none" stroke="#ab5a45" stroke-width="1.6" stroke-dasharray="3 2"/>
+<text x="325" y="454" font-size="8" fill="#795441" font-weight="500" font-family="Noto Sans JP, sans-serif">点線：湯めぐりの道</text>
+<text x="520" y="454" font-size="7" fill="#5e8c94" font-weight="500" font-family="Noto Sans JP, sans-serif">山形川</text>
+<path d="M675 410 V395 M672 400 L675 395 L678 400" fill="none" stroke="#496254" stroke-width="1"/>
+<text x="675" y="390" font-size="7" fill="#496254" font-weight="500" font-family="Noto Sans JP, sans-serif" text-anchor="middle">N</text>
+<text x="561" y="503" font-size="7" fill="#667c68" font-weight="500" font-family="Noto Sans JP, sans-serif">温泉街は縮尺不同</text>
+<text x="969" y="535" font-size="10" fill="#29483e" font-weight="500" font-family="Noto Sans JP, sans-serif" text-anchor="end">武蔵山形温泉組合  musashi-yamagata-onsen.example</text>
+</svg>

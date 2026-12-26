@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1040" viewBox="0 0 1000 541.6666666666666">
+<title>東王映画社 姉ちゃんの家出</title>
+<image x="0" y="0" width="1000" height="542" preserveAspectRatio="xMidYMid slice" href="../images/ad-24.jpg"/>
+<defs>
+<linearGradient id="a24" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0c4d65" stop-opacity=".05"/>
+<stop offset=".67" stop-color="#0c4d65" stop-opacity="0"/>
+<stop offset="1" stop-color="#082e43" stop-opacity=".88"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="1000" height="542" fill="url(#a24)"/>
+<text x="38" y="46" font-size="13" fill="#15516b" font-weight="500" font-family="Oswald, Noto Sans JP, sans-serif" letter-spacing="2">TOUOU FILMS  長編アニメーション映画</text>
+<text x="84" y="79.05" font-size="27" fill="#174a64" font-weight="700" font-family="Noto Serif JP, serif" writing-mode="vertical-rl" text-orientation="upright" letter-spacing="2.16">絶対、連れ戻す。</text>
+<text x="42" y="91.25" font-size="15" fill="#174a64" font-weight="500" font-family="Noto Serif JP, serif" writing-mode="vertical-rl" text-orientation="upright" letter-spacing="1.2">夏休み、弟のひとり旅が始まる。</text>
+<text x="207" y="369" font-size="17" fill="#fff9e2" font-weight="700" font-family="Noto Serif JP, serif" stroke="#164c62" stroke-width="2" paint-order="stroke">家出した姉を、連れ戻す。</text>
+<text x="191" y="432" font-size="68" fill="#fff8dc" font-weight="700" font-family="Noto Serif JP, serif" letter-spacing="1" stroke="#15516b" stroke-width="2" paint-order="stroke">姉ちゃんの家出</text>
+<text x="211" y="457" font-size="12" fill="#fff8dc" font-weight="500" font-family="Noto Sans JP, sans-serif" letter-spacing="2">製作・配給：東王映画社</text>
+<text x="210" y="485" font-size="12" fill="#fff9e5" font-weight="500" font-family="Noto Sans JP, sans-serif">声の出演：井上健太／小林美咲／牧添由紀　　監督・脚本：梅津章悟</text>
+<text x="210" y="515" font-size="22" fill="#fff9e5" font-weight="500" font-family="Noto Sans JP, sans-serif">7.17 FRI  全国公開</text>
+<text x="968" y="516" font-size="12" fill="#fff9e5" font-weight="500" font-family="Oswald, Noto Sans JP, sans-serif" text-anchor="end">touou-films.example/iede</text>
+</svg>

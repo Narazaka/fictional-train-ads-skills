@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1972" height="1368" viewBox="0 0 1000 693.7119675456389">
+<title>久留須工科大学 ロボットをつくる側になろう。</title>
+<rect x="0" y="0" width="1000" height="694" fill="#0b5378"/>
+<image x="292" y="73" width="708" height="364" preserveAspectRatio="xMaxYMid slice" href="../images/ad-07.jpg"/>
+<text x="28" y="57" font-size="61" fill="none" font-weight="400" font-family="Oswald, Noto Sans JP, sans-serif" stroke="#d6eef2" stroke-width="0.8" letter-spacing="2">BUILD YOUR ROBOT</text>
+<rect x="0" y="72" width="307" height="365" fill="#0b5378"/>
+<text x="31" y="123" font-size="14" fill="#c7e8ed" font-weight="700" font-family="Oswald, Noto Sans JP, sans-serif" textLength="247" lengthAdjust="spacingAndGlyphs">KURUSU INSTITUTE OF TECHNOLOGY</text>
+<text x="29" y="194" font-size="37" fill="#ffffff" font-weight="700" font-family="Noto Serif JP, serif">ロボットを</text>
+<text x="29" y="252" font-size="37" fill="#ffffff" font-weight="700" font-family="Noto Serif JP, serif">つくる側に</text>
+<text x="29" y="310" font-size="37" fill="#ffffff" font-weight="700" font-family="Noto Serif JP, serif">なろう。</text>
+<text x="32" y="369" font-size="12" fill="#d9edf0" font-weight="400" font-family="Noto Sans JP, sans-serif">自分で組んで、プログラムで動かす。</text>
+<text x="32" y="397" font-size="13" fill="#d9edf0" font-weight="400" font-family="Noto Sans JP, sans-serif">機械・電気・情報を学ぶ３学科。</text>
+<rect x="0" y="437" width="1000" height="257" fill="#ffffff"/>
+<text x="32" y="480" font-size="34" fill="#0b5378" font-weight="700" font-family="Oswald">OPEN CAMPUS</text>
+<text x="335" y="473" font-size="16" fill="#0b5378" font-weight="700" font-family="Oswald">2027</text>
+<text x="32" y="544" font-size="58" fill="#0b5378" font-weight="700" font-family="Oswald">6.20</text>
+<text x="145" y="545" font-size="13" fill="#0b5378" font-weight="700" font-family="Oswald">SUN</text>
+<line x1="215" y1="505" x2="215" y2="547" stroke="#91b4bf" stroke-width="1"/>
+<text x="245" y="544" font-size="58" fill="#0b5378" font-weight="700" font-family="Oswald">7.25</text>
+<text x="357" y="545" font-size="13" fill="#0b5378" font-weight="700" font-family="Oswald">SUN</text>
+<line x1="465" y1="453" x2="465" y2="551" stroke="#bdd0d7" stroke-width="1"/>
+<text x="493" y="472" font-size="16" fill="#0b5378" font-weight="700" font-family="Noto Sans JP">10:00–16:00  /  事前予約制</text>
+<text x="493" y="514" font-size="15" fill="#172a32" font-weight="400" font-family="Noto Sans JP">センサーで動くロボットの組立・制御体験</text>
+<text x="493" y="543" font-size="13" fill="#172a32" font-weight="400" font-family="Noto Sans JP">高校生向け90分ワークショップ。初心者歓迎。</text>
+<rect x="32" y="574" width="935" height="36" fill="#d9eced"/>
+<text x="48" y="598" font-size="14" fill="#0b5378" font-weight="700" font-family="Noto Sans JP, sans-serif">工学部  機械工学科  /  電気電子工学科  /  情報工学科</text>
+<path d="M36 634 L47 645 L59 634 L47 667 Z" fill="#0b5378"/>
+<text x="75" y="659" font-size="31" fill="#0b5378" font-weight="700" font-family="Noto Serif JP, serif">久留須工科大学</text>
+<text x="75" y="681" font-size="10" fill="#0b5378" font-weight="400" font-family="Noto Sans JP, sans-serif">学校法人久留須学園｜高湊駅徒歩８分</text>
+<text x="965" y="647" font-size="13" fill="#0b5378" font-weight="700" font-family="Noto Sans JP, sans-serif" text-anchor="end">体験メニュー・参加予約  →</text>
+<text x="965" y="678" font-size="21" fill="#0b5378" font-weight="700" font-family="Oswald, Noto Sans JP, sans-serif" text-anchor="end">kurusu-tech.example</text>
+</svg>

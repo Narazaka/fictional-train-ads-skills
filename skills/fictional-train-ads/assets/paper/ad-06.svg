@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1972" height="1368" viewBox="0 0 1000 693.7119675456389">
+<title>敬文大学 やりたいことは、大学で見つけてもいい。</title>
+<rect x="0" y="0" width="1000" height="694" fill="#fff9ed"/>
+<image x="0" y="0" width="1000" height="376" preserveAspectRatio="xMidYMid slice" href="../images/ad-06.jpg"/>
+<defs>
+<linearGradient id="b06fade">
+<stop stop-color="#fff9ed"/>
+<stop offset="1" stop-color="#fff9ed" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="510" height="376" fill="url(#b06fade)"/>
+<text x="32" y="44" font-size="17" fill="#e14c31" font-weight="700" font-family="Oswald, Noto Sans JP, sans-serif" letter-spacing="1.5">KEIBUN UNIVERSITY</text>
+<text x="30" y="104" font-size="31" fill="#2f3932" font-weight="700" font-family="Noto Sans JP, sans-serif">やりたいことは、</text>
+<text x="30" y="150" font-size="31" fill="#2f3932" font-weight="700" font-family="Noto Sans JP, sans-serif">大学で見つけてもいい。</text>
+<text x="34" y="210" font-size="15" fill="#3d5145" font-weight="400" font-family="Noto Sans JP, sans-serif">学部が決まっていなくても、大歓迎。</text>
+<rect x="32" y="247" width="192" height="45" fill="#f9d132"/>
+<text x="128" y="276" font-size="17" fill="#2f3932" font-weight="700" font-family="Noto Sans JP, sans-serif" text-anchor="middle">参加無料・予約受付中</text>
+<path d="M0 352 L1000 322 L1000 438 L0 468 Z" fill="#e75035"/>
+<text x="30" y="432" font-size="74" fill="#ffffff" font-weight="700" font-family="Oswald" letter-spacing="1.3">OPEN CAMPUS</text>
+<text x="972" y="376" font-size="18" fill="#ffffff" font-weight="700" font-family="Noto Sans JP" text-anchor="end">2027</text>
+<text x="972" y="403" font-size="14" fill="#ffffff" font-weight="700" font-family="Noto Sans JP" text-anchor="end">敬文大学</text>
+<text x="32" y="493" font-size="13" fill="#e14c31" font-weight="700" font-family="Oswald, Noto Sans JP, sans-serif">SUNDAY / 10:00–15:00</text>
+<text x="30" y="550" font-size="57" fill="#2d4234" font-weight="700" font-family="Oswald">6.13</text>
+<text x="143" y="550" font-size="13" fill="#2d4234" font-weight="700" font-family="Noto Sans JP">日</text>
+<text x="200" y="550" font-size="57" fill="#2d4234" font-weight="700" font-family="Oswald">7.18</text>
+<text x="313" y="550" font-size="13" fill="#2d4234" font-weight="700" font-family="Noto Sans JP">日</text>
+<text x="371" y="550" font-size="57" fill="#2d4234" font-weight="700" font-family="Oswald">8.22</text>
+<text x="486" y="550" font-size="13" fill="#2d4234" font-weight="700" font-family="Noto Sans JP">日</text>
+<image x="591" y="459" width="190" height="106" preserveAspectRatio="xMidYMid slice" href="../images/ad-06-2.jpg"/>
+<rect x="795" y="459" width="174" height="106" fill="#e9eed5"/>
+<text x="809" y="485" font-size="13" fill="#3c5140" font-weight="700" font-family="Noto Sans JP, sans-serif">経済学部・経営学部</text>
+<text x="809" y="509" font-size="13" fill="#3c5140" font-weight="700" font-family="Noto Sans JP, sans-serif">法学部・社会学部</text>
+<text x="809" y="544" font-size="11" fill="#3c5140" font-weight="400" font-family="Noto Sans JP, sans-serif">気になる学部を比較。</text>
+<line x1="32" y1="579" x2="968" y2="579" stroke="#cfccb7" stroke-width="1"/>
+<text x="32" y="609" font-size="17" fill="#2f4639" font-weight="700" font-family="Noto Sans JP, sans-serif">ヒット商品の秘密は？ SNSで社会はどう変わる？</text>
+<text x="32" y="636" font-size="13" fill="#172a32" font-weight="400" font-family="Noto Sans JP, sans-serif">本部キャンパス　甲北駅からスクールバス５分</text>
+<path d="M35 657 L48 642 L61 657 L48 672 Z" fill="#e75035"/>
+<text x="72" y="676" font-size="30" fill="#2f4639" font-weight="700" font-family="Noto Serif JP, serif">敬文大学</text>
+<text x="969" y="639" font-size="13" fill="#e14c31" font-weight="700" font-family="Noto Sans JP, sans-serif" text-anchor="end">２つの模擬授業を選んで体験  →</text>
+<text x="969" y="673" font-size="21" fill="#2f4639" font-weight="700" font-family="Oswald, Noto Sans JP, sans-serif" text-anchor="end">keibun-u.example</text>
+</svg>

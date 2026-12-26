@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1040" viewBox="0 0 1000 541.6666666666666">
+<title>茅野台まちづくり協議会 家だけ見ても、わからない。</title>
+<rect x="0" y="0" width="1000" height="541.6667" fill="#e5eadf"/>
+<image x="0" y="0" width="1000" height="542" preserveAspectRatio="xMidYMid slice" href="../images/ad-16.jpg"/>
+<defs>
+<linearGradient id="family-wash">
+<stop offset="0" stop-color="#f5f6e9" stop-opacity="0.94"/>
+<stop offset=".48" stop-color="#f5f6e9" stop-opacity="0.94"/>
+<stop offset=".85" stop-color="#f5f6e9" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="1000" height="542" fill="url(#family-wash)"/>
+<text x="37" y="51" font-size="14" fill="#365c4b" font-weight="500" font-family="Noto Serif JP, serif" letter-spacing="1.5">KAYANODAI  /  OPEN HOUSE WEEKEND</text>
+<text x="35" y="124" font-size="54" fill="#245a45" font-weight="700" font-family="Noto Serif JP, serif" letter-spacing="-2">家だけ見ても、</text>
+<text x="35" y="196" font-size="57" fill="#245a45" font-weight="700" font-family="Noto Serif JP, serif" letter-spacing="-1">わからない。</text>
+<text x="40" y="243" font-size="16" fill="#3b6250" font-weight="500" font-family="Noto Serif JP, serif">通学路も、買い物先も。地元スタッフがご案内。</text>
+<text x="41" y="302" font-size="31" fill="#245a45" font-weight="500" font-family="Noto Sans JP, sans-serif">茅野台 住宅・まち見学会</text>
+<text x="42" y="334" font-size="13" fill="#3c6250" font-weight="500" font-family="Noto Sans JP, sans-serif">12.12・13  10:00〜15:00  ｜  茅野台駅前集合・要予約</text>
+<rect x="0" y="371" width="1000" height="171" fill="#f5f3e8"/>
+<line x1="29" y1="388" x2="970" y2="388" stroke="#a6b2a2" stroke-width="0.7"/>
+<text x="31" y="416" font-size="13" fill="#4e7357" font-weight="500" font-family="Noto Sans JP, sans-serif">01  /  住宅を見る</text>
+<text x="31" y="446" font-size="22" fill="#245a45" font-weight="500" font-family="Noto Serif JP, serif">室内と日当たりを確認</text>
+<text x="31" y="474" font-size="12" fill="#4a6653" font-weight="500" font-family="Noto Sans JP, sans-serif">戸建て・集合住宅をご案内します</text>
+<line x1="346" y1="404" x2="346" y2="483" stroke="#b5bfae" stroke-width="0.6"/>
+<text x="370" y="416" font-size="13" fill="#4e7357" font-weight="500" font-family="Noto Sans JP, sans-serif">02  /  子育ての環境</text>
+<text x="370" y="446" font-size="22" fill="#245a45" font-weight="500" font-family="Noto Serif JP, serif">通学路を一緒に確認</text>
+<text x="370" y="474" font-size="12" fill="#4a6653" font-weight="500" font-family="Noto Sans JP, sans-serif">保育園・小学校周辺をまわります</text>
+<line x1="697" y1="404" x2="697" y2="483" stroke="#b5bfae" stroke-width="0.6"/>
+<text x="722" y="416" font-size="13" fill="#4e7357" font-weight="500" font-family="Noto Sans JP, sans-serif">03  /  毎日の買物</text>
+<text x="722" y="446" font-size="21" fill="#245a45" font-weight="500" font-family="Noto Serif JP, serif">買い物先まで歩いて確認</text>
+<text x="722" y="474" font-size="12" fill="#4a6653" font-weight="500" font-family="Noto Sans JP, sans-serif">スーパーや商店の場所をご案内</text>
+<text x="31" y="520" font-size="14" fill="#245a45" font-weight="500" font-family="Noto Sans JP, sans-serif">茅野台まちづくり協議会</text>
+<text x="970" y="520" font-size="12" fill="#4a6653" font-weight="500" font-family="Noto Sans JP, sans-serif" text-anchor="end">見学予約  kayanodai-machizukuri.example</text>
+</svg>

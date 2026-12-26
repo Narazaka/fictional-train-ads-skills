@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1040" viewBox="0 0 1000 541.6666666666666">
+<title>営業名刺台帳 社内の名刺をまとめて検索</title>
+<image x="0" y="0" width="1000" height="542" preserveAspectRatio="xMidYMid slice" href="../images/ad-27.jpg"/>
+<defs>
+<linearGradient id="b27">
+<stop stop-color="#0a274c" stop-opacity=".92"/>
+<stop offset=".63" stop-color="#0a274c" stop-opacity=".05"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="1000" height="542" fill="url(#b27)"/>
+<text x="37" y="49" font-size="17" fill="#cbdff3" font-weight="500" font-family="Noto Sans JP, sans-serif">法人向け 名刺・商談情報管理クラウド</text>
+<text x="36" y="121" font-size="42" fill="#fff" font-weight="700" font-family="Noto Serif JP, serif">あの名刺、</text>
+<text x="36" y="181" font-size="39" fill="#fff" font-weight="700" font-family="Noto Serif JP, serif">誰が持ってる？</text>
+<text x="41" y="220" font-size="17" fill="#d2e5f4" font-weight="500" font-family="Noto Sans JP, sans-serif">社内の名刺をまとめて、誰でも検索。</text>
+<text x="38" y="307" font-size="57" fill="#fff" font-weight="800" font-family="Noto Sans JP, sans-serif" letter-spacing="2">営業名刺台帳</text>
+<text x="44" y="339" font-size="18" fill="#d2e5f4" font-weight="500" font-family="Noto Sans JP, sans-serif">大橋情報システム株式会社</text>
+<rect x="39" y="367" width="518" height="95" fill="#eff6fc" rx="4"/>
+<text x="54" y="390" font-size="12" fill="#164a75" font-weight="500" font-family="Noto Sans JP, sans-serif">撮影して登録</text>
+<text x="231" y="390" font-size="12" fill="#164a75" font-weight="500" font-family="Noto Sans JP, sans-serif">会社名・氏名で検索</text>
+<text x="410" y="390" font-size="12" fill="#164a75" font-weight="500" font-family="Noto Sans JP, sans-serif">商談メモを共有</text>
+<rect x="56" y="402" width="112" height="44" fill="#fff" rx="2" stroke="#bad0e1"/>
+<rect x="65" y="411" width="20" height="24" fill="#a9c7da"/>
+<line x1="94" y1="415" x2="158" y2="415" stroke="#487394" stroke-width="3"/>
+<line x1="94" y1="427" x2="146" y2="427" stroke="#aac0d2" stroke-width="2"/>
+<line x1="191" y1="424" x2="215" y2="424" stroke="#487394" stroke-width="2"/>
+<path d="M210 419 L215 424 L210 429" fill="none" stroke="#487394" stroke-width="2"/>
+<rect x="232" y="402" width="124" height="44" fill="#fff" rx="2" stroke="#bad0e1"/>
+<rect x="240" y="409" width="107" height="11" fill="#e5edf5"/>
+<text x="245" y="417" font-size="7" fill="#487394" font-weight="500" font-family="Noto Sans JP, sans-serif">会社・氏名・担当で検索</text>
+<line x1="241" y1="430" x2="347" y2="430" stroke="#aac0d2" stroke-width="2"/>
+<line x1="241" y1="438" x2="332" y2="438" stroke="#aac0d2" stroke-width="2"/>
+<line x1="373" y1="424" x2="397" y2="424" stroke="#487394" stroke-width="2"/>
+<path d="M392 419 L397 424 L392 429" fill="none" stroke="#487394" stroke-width="2"/>
+<rect x="414" y="402" width="122" height="44" fill="#fff" rx="2" stroke="#bad0e1"/>
+<text x="423" y="418" font-size="10" fill="#487394" font-weight="500" font-family="Noto Sans JP, sans-serif">商談メモ  /  担当者</text>
+<line x1="423" y1="429" x2="523" y2="429" stroke="#aac0d2" stroke-width="2"/>
+<line x1="423" y1="438" x2="508" y2="438" stroke="#aac0d2" stroke-width="2"/>
+<text x="42" y="498" font-size="19" fill="#fff" font-weight="500" font-family="Noto Sans JP, sans-serif">製品資料・利用料金はこちら →</text>
+<text x="42" y="525" font-size="21" fill="#fff" font-weight="500" font-family="Oswald, Noto Sans JP, sans-serif">ohashi-system.example/meishi</text>
+<text x="966" y="516" font-size="10" fill="#d2e5f4" font-weight="500" font-family="Noto Sans JP, sans-serif" text-anchor="end">大橋情報システム株式会社　※画面はイメージです。</text>
+</svg>

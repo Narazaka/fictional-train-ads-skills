@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1040" viewBox="0 0 1000 541.6666666666666">
+<title>白川町商店会 着物で出かけませんか。</title>
+<rect x="0" y="0" width="1000" height="541.6667" fill="#f4eee1"/>
+<image x="0" y="0" width="1000" height="542" preserveAspectRatio="xMidYMid slice" href="../images/ad-15.jpg"/>
+<defs>
+<linearGradient id="town-paper">
+<stop offset="0" stop-color="#fff8ec" stop-opacity="0.94"/>
+<stop offset=".48" stop-color="#fff8ec" stop-opacity="0.94"/>
+<stop offset=".85" stop-color="#fff8ec" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="1000" height="542" fill="url(#town-paper)"/>
+<text x="40" y="52" font-size="14" fill="#7c4649" font-weight="500" font-family="Noto Serif JP, serif" letter-spacing="1.5">SHIRAKAWACHO  /  KIMONO WALK</text>
+<text x="38" y="125" font-size="59" fill="#523d3c" font-weight="700" font-family="Noto Serif JP, serif" letter-spacing="-2">着物で</text>
+<text x="38" y="202" font-size="51" fill="#9f4148" font-weight="700" font-family="Noto Serif JP, serif" letter-spacing="-2">出かけませんか。</text>
+<text x="43" y="246" font-size="17" fill="#614d49" font-weight="500" font-family="Noto Serif JP, serif">着付け・小物付き。手ぶらで町歩き。</text>
+<text x="473" y="25.4" font-size="16" fill="#6f3d42" font-weight="500" font-family="Noto Serif JP, serif" writing-mode="vertical-rl" text-orientation="upright" letter-spacing="1.28">白川町、春のきもの散歩。</text>
+<circle cx="96" cy="326" r="38" fill="none" stroke="#a24b4e" stroke-width="1.5"/>
+<circle cx="96" cy="326" r="33" fill="none" stroke="#a24b4e" stroke-width="0.6"/>
+<text x="96" y="295.7" font-size="18" fill="#a24b4e" font-weight="500" font-family="Noto Serif JP, serif" writing-mode="vertical-rl" text-orientation="upright" letter-spacing="1.44">白川町</text>
+<text x="156" y="315" font-size="24" fill="#6b4441" font-weight="500" font-family="Noto Serif JP, serif">きもの一日 3,800円</text>
+<text x="157" y="344" font-size="12" fill="#6b4441" font-weight="500" font-family="Noto Sans JP, sans-serif">税込・着付け約30分／白川町駅前案内所で予約</text>
+<rect x="29" y="378" width="518" height="137" fill="#fff8ea" fill-opacity="0.97"/>
+<text x="42" y="394" font-size="10" fill="#774846" font-weight="500" font-family="Noto Sans JP, sans-serif">きもの散歩マップ</text>
+<text x="258" y="394" font-size="9" fill="#774846" font-weight="500" font-family="Noto Sans JP, sans-serif">モデルコース 約1.1km</text>
+<rect x="151" y="406" width="32" height="26" fill="#e5dace" stroke="#d1bfae" stroke-width="0.5"/>
+<rect x="196" y="407" width="32" height="26" fill="#e5dace" stroke="#d1bfae" stroke-width="0.5"/>
+<rect x="243" y="407" width="21" height="26" fill="#e5dace" stroke="#d1bfae" stroke-width="0.5"/>
+<rect x="152" y="458" width="31" height="13" fill="#e5dace" stroke="#d1bfae" stroke-width="0.5"/>
+<rect x="197" y="459" width="31" height="12" fill="#e5dace" stroke="#d1bfae" stroke-width="0.5"/>
+<rect x="291" y="435" width="29" height="23" fill="#e5dace" stroke="#d1bfae" stroke-width="0.5"/>
+<rect x="416" y="437" width="33" height="25" fill="#e5dace" stroke="#d1bfae" stroke-width="0.5"/>
+<rect x="465" y="437" width="34" height="25" fill="#e5dace" stroke="#d1bfae" stroke-width="0.5"/>
+<path d="M346 399 V503" fill="none" stroke="#9bc6ce" stroke-width="22"/>
+<path d="M346 399 V503" fill="none" stroke="#d8edef" stroke-width="1"/>
+<path d="M78 449 H324 M368 449 H527 M119 421 H519 M119 478 H519 M138 402 V503 M275 401 V501 M397 400 V503" fill="none" stroke="#ccbfac" stroke-width="8"/>
+<path d="M78 449 H324 M368 449 H527 M119 421 H519 M119 478 H519 M138 402 V503 M275 401 V501 M397 400 V503" fill="none" stroke="#fffdf5" stroke-width="6"/>
+<rect x="330" y="416" width="32" height="10" fill="#fffdf5" stroke="#8aa6a6" stroke-width="0.7"/>
+<rect x="330" y="473" width="32" height="10" fill="#fffdf5" stroke="#8aa6a6" stroke-width="0.7"/>
+<text x="332" y="412" font-size="7" fill="#527b82" font-weight="500" font-family="Noto Sans JP, sans-serif">北橋</text>
+<text x="333" y="492" font-size="7" fill="#527b82" font-weight="500" font-family="Noto Sans JP, sans-serif">南橋</text>
+<line x1="60" y1="400" x2="60" y2="504" stroke="#8b756b" stroke-width="4"/>
+<line x1="60" y1="400" x2="60" y2="504" stroke="#fff8ea" stroke-width="2" stroke-dasharray="5 3"/>
+<rect x="52" y="434" width="16" height="31" fill="#836b61"/>
+<line x1="68" y1="449" x2="79" y2="449" stroke="#ccbfac" stroke-width="8"/>
+<line x1="68" y1="449" x2="79" y2="449" stroke="#fffdf5" stroke-width="6"/>
+<text x="76" y="492" font-size="9" fill="#704b44" font-weight="500" font-family="Noto Sans JP, sans-serif">白川町駅</text>
+<text x="76" y="505" font-size="7" fill="#704b44" font-weight="500" font-family="Noto Sans JP, sans-serif">東口</text>
+<rect x="126" y="434" width="24" height="14" fill="#ac685e"/>
+<text x="118" y="429" font-size="9" fill="#7d4640" font-weight="500" font-family="Noto Sans JP, sans-serif">着付け受付</text>
+<text x="177" y="444" font-size="9" fill="#7d4640" font-weight="500" font-family="Noto Serif JP, serif" letter-spacing="3">商 店 街</text>
+<rect x="394" y="405" width="26" height="14" fill="#ac685e"/>
+<text x="425" y="415" font-size="9" fill="#7d4640" font-weight="500" font-family="Noto Sans JP, sans-serif">町家カフェ</text>
+<text x="423" y="431" font-size="7" fill="#856f61" font-weight="500" font-family="Noto Sans JP, sans-serif">中庭・喫茶</text>
+<path d="M79 449 H275 V421 H397 V478 H138 V449 H79" fill="none" stroke="#a6505c" stroke-width="2" stroke-dasharray="3 2" stroke-linecap="round"/>
+<path d="M310 418 L319 421 L310 424 Z M228 475 L219 478 L228 481 Z" fill="#a6505c"/>
+<text x="293" y="449" font-size="8" fill="#527b82" font-weight="500" font-family="Noto Sans JP, sans-serif">運河</text>
+<text x="287" y="463" font-size="7" fill="#527b82" font-weight="500" font-family="Noto Sans JP, sans-serif">遊歩道</text>
+<line x1="333" y1="431" x2="333" y2="467" stroke="#b6c989" stroke-width="2" stroke-dasharray="2 2"/>
+<line x1="359" y1="431" x2="359" y2="467" stroke="#b6c989" stroke-width="2" stroke-dasharray="2 2"/>
+<path d="M525 421 V405 M522 410 L525 405 L528 410" fill="none" stroke="#795c51" stroke-width="1"/>
+<text x="525" y="402" font-size="7" fill="#795c51" font-weight="500" font-family="Noto Sans JP, sans-serif" text-anchor="middle">N</text>
+<line x1="444" y1="495" x2="514" y2="495" stroke="#795c51" stroke-width="1"/>
+<line x1="444" y1="492" x2="444" y2="498" stroke="#795c51" stroke-width="1"/>
+<line x1="514" y1="492" x2="514" y2="498" stroke="#795c51" stroke-width="1"/>
+<text x="444" y="507" font-size="7" fill="#795c51" font-weight="500" font-family="Noto Sans JP, sans-serif">0</text>
+<text x="514" y="507" font-size="7" fill="#795c51" font-weight="500" font-family="Noto Sans JP, sans-serif" text-anchor="end">100m</text>
+<text x="165" y="506" font-size="7" fill="#795c51" font-weight="500" font-family="Noto Sans JP, sans-serif">点線：おすすめ散策ルート</text>
+<text x="968" y="513" font-size="13" fill="#fff9ed" font-weight="500" font-family="Noto Serif JP, serif" text-anchor="end">白川町商店会</text>
+<text x="968" y="534" font-size="10" fill="#704b44" font-weight="500" font-family="Noto Sans JP, sans-serif" text-anchor="end">町歩き案内  shirakawacho-shotenkai.example</text>
+</svg>

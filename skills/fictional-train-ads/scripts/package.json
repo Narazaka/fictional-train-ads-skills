@@ -1,0 +1,8 @@
+{
+  "name": "fictional-train-ads-proof",
+  "private": true,
+  "license": "CC0-1.0",
+  "dependencies": {
+    "sharp": "0.35.5"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "架空の車内広告制作"
+  short_description: "日本の車内広告の企画、命名、コピー、写真演出、組版、講評を32点の作例で支援"
+  default_prompt: "$fictional-train-ads を使って、架空の車内広告の企画と紙面を作ってください。"
